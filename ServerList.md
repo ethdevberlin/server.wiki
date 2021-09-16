@@ -1,7 +1,10 @@
- * [MasterNode](MasterNode)
- * [Komputing](Komputing)
- * [Gather](Gather)
- * [Archive](Archive)
- * [MainNode](MainNode)
- * [pi](pi)
- * [Experiment](Experiment)
+ * Active:
+   * [MasterNode](MasterNode)
+   * [Komputing](Komputing)
+   * [Gather](Gather)
+   * [Archive](Archive)
+ * Planning
+   * [MainNode](MainNode)
+   * [pi](pi)
+   * [Experiment](Experiment)
+   * [Builder](Builder)
