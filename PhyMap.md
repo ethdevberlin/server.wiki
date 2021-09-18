@@ -1,6 +1,6 @@
 | port | box | PoE | Usage | Remarks |
 | ---- | --- | --- | ----- | ------- |
-| A1   | 1   | NO  |       |         |
+| A1   | 1   | YES | AP    | Entrance|
 | A2   | 1   | NO  |       |         |
 | A3   | 1   | NO  |       |         |
 | A4   | 1   | NO  |       |         |
@@ -22,7 +22,7 @@
 | B8   | 1   | NO  |       |         |
 | B9   | 1   | NO  |       |         |
 | B10  | 1   | NO  |       |         |
-| B11  | 1   | NO  |       |         |
+| B11  | 1   | YES |  AP   | BackYard|
 | B12  | 1   | NO  |       |         |
 | B13  | 1   | NO  |       |         |
 | B14  | 1   | NO  |       |         |
@@ -52,7 +52,7 @@
 | C14  | 1   | NO  |       |         |
 | C15  | 1   | NO  |       |         |
 | C16  | 1   | NO  |       |         |
-| C17  | 1   | YES | UniFi FlexHD |  |
+| C17  | 1   | YES | AP    | UniFi FlexHD |
 | C18  | 1   | NO  |       |         |
 | C19  | 1   | NO  |       |         |
 | C20  | 1   | NO  |       |         |
