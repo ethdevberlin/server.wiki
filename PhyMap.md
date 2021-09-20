@@ -39,7 +39,7 @@
 | C1   | 1   | NO  |       |         |
 | C2   | 1   | NO  |       |         |
 | C3   | 1   | NO  |       |         |
-| C4   | 1   | NO  |       |         |
+| C4   | 1   | NO  | Switch Sofa area|         |
 | C5   | 1   | NO  |       |         |
 | C6   | 1   | NO  |       |         |
 | C7   | 1   | NO  |       |         |
